@@ -405,6 +405,15 @@
     "score_effect": null
   },
   {
+    "id": "094313185e4432064eee",
+    "source_id": "aljazeera",
+    "title": "Lebanese soldier killed during Hezbollah protests",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
+    "published": "Wed, 02 Dec 2026 01:53:44 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "09bc501e3019c4292891",
     "source_id": "aljazeera",
     "title": "Flames rise from burning ship near Strait of Hormuz",
@@ -2154,6 +2163,15 @@
     "score_effect": null
   },
   {
+    "id": "29a147d25a280a1d5aea",
+    "source_id": "axios",
+    "title": "Trump tells Axios he had \"very good conversation\" with Israel's Eisenkot",
+    "url": "https://www.axios.com/2026/12/01/eisenkot-trump-call-israel-netanyahu",
+    "published": "Tue, 01 Dec 2026 16:52:33 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "29c9e8954d3cbece48f2",
     "source_id": "simorghdata369",
     "title": "🔴عربستان ظرفیت ذخیره نفت خود در ژاپن را سه‌برابر می‌کند؛ توافق تازه برای ذخیره ۲۴ میلیون بشکه",
@@ -2448,6 +2466,18 @@
     "url": "https://t.me/simorghdata369/3377",
     "published": "2026-11-06T12:26:59+00:00",
     "excerpt": "🔴بحران سیاسی در اقلیم کردستان عراق؛ اتحادیه میهنی از دولت خارج شد و به تشکیل دولت موازی هشدار داد بافل طالبانی، رهبر اتحادیه میهنی کردستان عراق (PUK)، شامگاه پنجشنبه ۵ نوامبر اعلام کرد حزبش از دولت اقلیم کردستان خارج می‌شود و تصمیمات پارلمان تازه‌فعال‌شده را به رسمیت نمی‌شناسد. 📌 این تصمیم پس از برگزاری نشست پارلمان اقلیم با حضور ۵۲ نماینده از مجموع ۱۰۰ نماینده، بدون مشارکت رسمی اتحادیه میهنی و برخی احزاب دیگر اتخاذ شد. 📌 طالبانی هشدار داد چنانچه حزب دموکرات کردستان اقدام به تعیین رئیس اقلیم، نخست‌وزیر و وزیران کند، اتحادیه میهنی نیز ممکن است ساختار مدیریتی موازی تشکیل دهد. ⚠️❗️ راهبردی: این تحول شکاف سیاسی میان دو حزب اصلی حاکم بر اقلیم هم‌مرز ایران را تشدید کرده است. تشکیل دولت موازی هنوز قطعی نیست. 🌟 آشیان سیمرغ | تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata369✅ zal🔋 👉👍👍👍",
+    "source_kind": "public_telegram_preview",
+    "status": "unverified_candidate",
+    "verification": "requires_independent_primary_or_reputable_source",
+    "score_effect": null
+  },
+  {
+    "id": "2e4fd44491d9f9ae182a",
+    "source_id": "simorghdata369",
+    "title": "🔴ترامپ گزارش «جنگ خاموش» علیه اقتصاد ایران را بازنشر کرد",
+    "url": "https://t.me/simorghdata369/4556",
+    "published": "2026-12-01T18:10:19+00:00",
+    "excerpt": "🔴ترامپ گزارش «جنگ خاموش» علیه اقتصاد ایران را بازنشر کرد دونالد ترامپ، رئیس‌جمهوری آمریکا، در حساب خود در شبکه اجتماعی تروث سوشال، گزارشی از روزنامه وال‌استریت ژورنال درباره پیامدهای اقتصادی محاصره دریایی ایران بازنشر کرد. #️⃣این گزارش به تشدید فشارهای اقتصادی، کاهش منابع مالی دولت و اختلافات داخلی درباره نحوه مواجهه با بحران پرداخته است. #️⃣بازنشر این گزارش در شرایطی صورت می‌گیرد که وزارت خزانه‌داری آمریکا نیز بر تداوم فشار حداکثری علیه جمهوری اسلامی تأکید کرده است. ⚠️ترامپ در این پست دستور نظامی یا تحریم جدیدی اعلام نکرده است. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata36✅ zal🔋 👉👍👍👍",
     "source_kind": "public_telegram_preview",
     "status": "unverified_candidate",
     "verification": "requires_independent_primary_or_reputable_source",
@@ -3345,6 +3375,15 @@
     "score_effect": null
   },
   {
+    "id": "3b6a3286c3c20d520739",
+    "source_id": "aljazeera",
+    "title": "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
+    "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine?traffic_source=rss",
+    "published": "Wed, 02 Dec 2026 00:18:17 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "3b832fb3fccca11c546d",
     "source_id": "simorghdata369",
     "title": "🔴UKMTO: اصابت پرتابه ناشناس به نفتکش در تنگه هرمز؛ یک خدمه مفقود است",
@@ -3741,6 +3780,18 @@
     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/9/israeli-tourists-spark-outrage-over-video-pushing-tour-guide-into-sea?traffic_source=rss",
     "published": "Mon, 09 Nov 2026 17:17:39 +0000",
     "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
+    "id": "40f684e1e3ebb745066c",
+    "source_id": "simorghdata369",
+    "title": "🔴سفیر پاکستان شایعه انسداد مرزهای مشترک با ایران را تکذیب کرد",
+    "url": "https://t.me/simorghdata369/4565",
+    "published": "2026-12-01T20:10:20+00:00",
+    "excerpt": "🔴سفیر پاکستان شایعه انسداد مرزهای مشترک با ایران را تکذیب کرد سفیر پاکستان در تهران، گزارش‌های منتشرشده در شبکه‌های اجتماعی درباره بسته‌شدن مرزهای مشترک ایران و پاکستان را رد کرد. #️⃣او اعلام کرد تردد و تبادل کالا میان دو کشور ادامه دارد و مسیر ترانزیت کالا از طریق ایران همچنان برقرار است. #️⃣این اظهارات در شرایطی مطرح می‌شود که مسیرهای زمینی تجارت ایران، به‌دلیل تداوم محاصره دریایی آمریکا، از اهمیت بیشتری برخوردار شده‌اند. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata36✅ zal🪫 👉👍👍👍",
+    "source_kind": "public_telegram_preview",
+    "status": "unverified_candidate",
+    "verification": "requires_independent_primary_or_reputable_source",
     "score_effect": null
   },
   {
@@ -5979,6 +6030,18 @@
     "score_effect": null
   },
   {
+    "id": "6772e4bdfd4c3535da2c",
+    "source_id": "simorghdata369",
+    "title": "🔴رویترز: مذاکرات پیشرفته امارات برای خرید ۸۰۰ میلیون دلار سامانه موشکی از هند",
+    "url": "https://t.me/simorghdata369/4563",
+    "published": "2026-12-01T19:31:46+00:00",
+    "excerpt": "🔴رویترز: مذاکرات پیشرفته امارات برای خرید ۸۰۰ میلیون دلار سامانه موشکی از هند خبرگزاری رویترز به نقل از سه منبع مطلع گزارش داد امارات متحده عربی در مراحل پیشرفته مذاکره با هند برای خرید دست‌کم پنج سامانه موشکی کروز مافوق صوت براهموس قرار دارد. #️⃣ارزش احتمالی این قرارداد حدود ۸۰۰ میلیون دلار برآورد شده است. #️⃣رویترز این مذاکرات را در چارچوب افزایش تقاضای دفاعی کشورهای منطقه پس از جنگ ایران و نگرانی درباره تداوم تأمین تسلیحات آمریکایی ارزیابی کرده است. ⚠️هنوز امضای قرارداد یا تحویل این سامانه‌ها رسماً تأیید نشده است. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata36✅ zal🪫 👉👍👍👍",
+    "source_kind": "public_telegram_preview",
+    "status": "unverified_candidate",
+    "verification": "requires_independent_primary_or_reputable_source",
+    "score_effect": null
+  },
+  {
     "id": "67c1a2515d08e47aea5f",
     "source_id": "simorghdata369",
     "title": "🔴 دولت یمن خطاب به تهران: تسلیح حوثی‌ها را متوقف کنید و نیروهای نظامی خود را خارج کنید",
@@ -5996,6 +6059,15 @@
     "title": "Hegseth faces impeachment resolution from a GOP member with little to lose",
     "url": "https://www.axios.com/2026/11/09/pete-hegseth-impeachment-iran-war",
     "published": "Mon, 09 Nov 2026 21:39:37 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
+    "id": "683b5f7ff2aa02cbdae5",
+    "source_id": "axios",
+    "title": "Senate Dems' chaos caucus tests Schumer",
+    "url": "https://www.axios.com/2026/12/01/senate-democrats-chuck-schumer-leadership-elections-van-hollen",
+    "published": "Tue, 01 Dec 2026 10:10:05 +0000",
     "status": "unverified_candidate",
     "score_effect": null
   },
@@ -6080,6 +6152,15 @@
     "title": "How is the US-Israeli war on Iran causing havoc in Europe?",
     "url": "https://www.aljazeera.com/news/2026/10/25/how-is-the-us-israeli-war-on-iran-causing-havoc-in-europe?traffic_source=rss",
     "published": "Sun, 25 Oct 2026 14:47:55 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
+    "id": "699cc0ea55cd549cd33d",
+    "source_id": "aljazeera",
+    "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
+    "published": "Wed, 02 Dec 2026 00:00:00 +0000",
     "status": "unverified_candidate",
     "score_effect": null
   },
@@ -6540,6 +6621,15 @@
     "score_effect": null
   },
   {
+    "id": "70ce90c5ea91c2f4a847",
+    "source_id": "aljazeera",
+    "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+    "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+    "published": "Tue, 01 Dec 2026 21:13:49 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "711cc9e0e5b276ce2aba",
     "source_id": "simorghdata369",
     "title": "🔴نیویورک‌تایمز: اسرائیل درباره احتمال استفاده ایران از سلاح شیمیایی به آمریکا هشدار داد؛ تردید مقام‌های آمریکایی درباره اعتبار اطلاعات",
@@ -6966,6 +7056,15 @@
     "source_kind": "public_telegram_preview",
     "status": "unverified_candidate",
     "verification": "requires_independent_primary_or_reputable_source",
+    "score_effect": null
+  },
+  {
+    "id": "79a1f5d9fab20127c877",
+    "source_id": "bbc",
+    "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+    "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 01 Dec 2026 13:46:27 GMT",
+    "status": "unverified_candidate",
     "score_effect": null
   },
   {
@@ -7497,6 +7596,18 @@
     "url": "https://t.me/simorghdata369/4119",
     "published": "2026-11-24T09:33:47+00:00",
     "excerpt": "🔴مقام قضایی ایران: بیش از ۲۹۰ میلیارد دلار حکم علیه آمریکا صادر شده است؛ پرداخت بخشی از غرامت از محل کشتی‌های توقیفی حسن عبدلیان‌پور، رئیس مرکز وکلای قوه قضائیه، اعلام کرد ارزش احکام صادرشده علیه آمریکا در محاکم داخلی ایران از ۲۹۰ میلیارد دلار عبور کرده است. #️⃣ وی همچنین از توقیف چند کشتی مرتبط با آمریکا و برنامه پرداخت بخشی از غرامت‌ها از محل این شناورها خبر داد. #️⃣ به گفته او، اقدامات حقوقی علیه اردن و برخی دیگر از کشورهای عربی نیز دنبال می‌شود. ⚠️هنوز هویت کشتی‌ها، ارزش دارایی‌های توقیف‌شده و میزان غرامت وصول‌شده مشخص نیست. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata369✅ zal🔋🔋 👉👍👍👍",
+    "source_kind": "public_telegram_preview",
+    "status": "unverified_candidate",
+    "verification": "requires_independent_primary_or_reputable_source",
+    "score_effect": null
+  },
+  {
+    "id": "82c252f380cb65b105ab",
+    "source_id": "simorghdata369",
+    "title": "🔴مسکو: پیشنهاد کمک به حل بحران ایران را به تهران و واشنگتن منتقل کردیم",
+    "url": "https://t.me/simorghdata369/4566",
+    "published": "2026-12-01T20:31:31+00:00",
+    "excerpt": "🔴مسکو: پیشنهاد کمک به حل بحران ایران را به تهران و واشنگتن منتقل کردیم سرگئی شویگو، دبیر شورای امنیت روسیه، در دیدار با عاصم منیر، فرمانده ارتش پاکستان، اعلام کرد مسکو آمادگی خود برای مشارکت در حل‌وفصل بحران ایران را به مقام‌های تهران و واشنگتن اطلاع داده است. #️⃣شویگو همچنین از تلاش‌های میانجیگرانه پاکستان حمایت کرد و راه‌حل سیاسی و دیپلماتیک را مسیر مناسب خروج از بحران دانست. ⚠️هنوز پذیرش این پیشنهاد از سوی تهران یا واشنگتن و آغاز دور جدید مذاکرات تأیید نشده است. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata36✅ zal🪫 👉👍👍👍",
     "source_kind": "public_telegram_preview",
     "status": "unverified_candidate",
     "verification": "requires_independent_primary_or_reputable_source",
@@ -8187,6 +8298,15 @@
     "score_effect": null
   },
   {
+    "id": "8f9663e7d7a619360269",
+    "source_id": "axios",
+    "title": "Behind the Curtain: The Musk and media codependence",
+    "url": "https://www.axios.com/2026/12/01/legacy-media-elon-musk-wrong",
+    "published": "Tue, 01 Dec 2026 10:31:44 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "8fa0d8677877d8c94d5e",
     "source_id": "bbc",
     "title": "Why it could take time for a new Israeli government to form",
@@ -8619,6 +8739,15 @@
     "score_effect": null
   },
   {
+    "id": "972f5da7601ea7ffb8d2",
+    "source_id": "bbc",
+    "title": "Inside a West Bank church set on fire by Israeli extremists",
+    "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 01 Dec 2026 19:05:05 GMT",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "977ba2fb7f3fdb021323",
     "source_id": "aljazeera",
     "title": "Bessent confirms he’s living on US military base over Iran fears",
@@ -9045,6 +9174,15 @@
     "score_effect": null
   },
   {
+    "id": "a053424eeb0877b9e5ae",
+    "source_id": "bbc",
+    "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+    "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 01 Dec 2026 06:12:20 GMT",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "a05cb416ee11000ebcf6",
     "source_id": "simorghdata369",
     "title": "🔴فایننشال‌تایمز: کشورهای خلیج فارس به دنبال کاهش وابستگی به هرمز هستند",
@@ -9129,6 +9267,15 @@
     "source_kind": "public_telegram_preview",
     "status": "unverified_candidate",
     "verification": "requires_independent_primary_or_reputable_source",
+    "score_effect": null
+  },
+  {
+    "id": "a1295564436a61c54987",
+    "source_id": "bbc",
+    "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+    "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+    "published": "Tue, 01 Dec 2026 17:47:29 GMT",
+    "status": "unverified_candidate",
     "score_effect": null
   },
   {
@@ -9372,6 +9519,18 @@
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
     "published": "Tue, 01 Dec 2026 00:00:00 +0000",
     "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
+    "id": "a533e2ef28f00714b8a5",
+    "source_id": "simorghdata369",
+    "title": "🔴وضعیت امنیتی در پایگاه مورد استفاده نیروهای آمریکایی در بریتانیا؛ گزارش کشف بسته مشکوک",
+    "url": "https://t.me/simorghdata369/4570",
+    "published": "2026-12-01T21:39:03+00:00",
+    "excerpt": "🔴وضعیت امنیتی در پایگاه مورد استفاده نیروهای آمریکایی در بریتانیا؛ گزارش کشف بسته مشکوک وزارت دفاع بریتانیا اعلام کرد نیروهای امدادی و امنیتی در حال بررسی گزارش وجود یک بسته مشکوک در پایگاه هوایی مولز‌ورث هستند. #️⃣این پایگاه از مراکز مورد استفاده نیروهای آمریکایی در بریتانیاست. #️⃣فرماندهی اروپایی ارتش آمریکا نیز در جریان این حادثه قرار دارد. ⚠️تاکنون ماهیت بسته، نتیجه بررسی‌های امنیتی و ارتباط احتمالی حادثه با ایران مشخص نشده است. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata36✅ zal🪫 👉👍👍👍",
+    "source_kind": "public_telegram_preview",
+    "status": "unverified_candidate",
+    "verification": "requires_independent_primary_or_reputable_source",
     "score_effect": null
   },
   {
@@ -9942,6 +10101,18 @@
     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/swimmer-braves-tanker-attacks-to-expose-hormuz-contamination?traffic_source=rss",
     "published": "Sat, 21 Nov 2026 08:39:35 +0000",
     "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
+    "id": "b13807554ad7cb9c504c",
+    "source_id": "simorghdata369",
+    "title": "🔴ترامپ: آیزنکوت درباره ایران دیدگاهی مشابه من دارد",
+    "url": "https://t.me/simorghdata369/4568",
+    "published": "2026-12-01T21:17:19+00:00",
+    "excerpt": "🔴ترامپ: آیزنکوت درباره ایران دیدگاهی مشابه من دارد دونالد ترامپ در تازه‌ترین اظهارات خود در کاخ سفید، گفت‌وگوی تلفنی با گادی آیزنکوت، رهبر حزب یاشار اسرائیل، را سازنده توصیف کرد. #️⃣رئیس‌جمهور آمریکا گفت برداشت او از این گفت‌وگو آن است که آیزنکوت نیز با جلوگیری از دستیابی ایران به سلاح هسته‌ای موافق است. #️⃣این نخستین موضع‌گیری علنی ترامپ درباره محتوای گفت‌وگوی اخیر با آیزنکوت است که آسوشیتدپرس گزارش کرده است. ⚠️هنوز هیچ تصمیم مشترکی درباره آغاز عملیات نظامی جدید علیه ایران اعلام نشده است. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata36✅ zal🪫 👉👍👍👍",
+    "source_kind": "public_telegram_preview",
+    "status": "unverified_candidate",
+    "verification": "requires_independent_primary_or_reputable_source",
     "score_effect": null
   },
   {
@@ -11937,6 +12108,18 @@
     "score_effect": null
   },
   {
+    "id": "dacc790228d5bad6e49a",
+    "source_id": "simorghdata369",
+    "title": "🔴گزارش جدید مؤسسه مطالعات امنیت ملی اسرائیل؛ کاهش ۵۲ درصدی صادرات چین به ایران",
+    "url": "https://t.me/simorghdata369/4564",
+    "published": "2026-12-01T19:53:01+00:00",
+    "excerpt": "🔴گزارش جدید مؤسسه مطالعات امنیت ملی اسرائیل؛ کاهش ۵۲ درصدی صادرات چین به ایران مؤسسه مطالعات امنیت ملی اسرائیل (INSS) امروز پژوهشی درباره تأثیر جنگ، تحریم‌ها و محاصره دریایی بر روابط اقتصادی ایران و چین منتشر کرد. #️⃣براساس داده‌های تجاری مورد استناد این مؤسسه، صادرات چین به ایران در هفت ماه نخست سال ۲۰۲۶ حدود ۵۲ درصد کاهش یافته است. #️⃣پژوهشگران این مؤسسه، افزایش مخاطرات حمل‌ونقل، دشواری انتقال پول و محدودیت‌های مالی را از عوامل مؤثر بر کاهش تجارت دانسته‌اند. ⚠️این آمار مربوط به دوره ژانویه تا ژوئیه است و نباید به‌عنوان کاهش تازه تجارت در ماه دسامبر تلقی شود. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata36✅ zal🪫 👉👍👍👍",
+    "source_kind": "public_telegram_preview",
+    "status": "unverified_candidate",
+    "verification": "requires_independent_primary_or_reputable_source",
+    "score_effect": null
+  },
+  {
     "id": "dacddaed0eef63e74c1b",
     "source_id": "simorghdata369",
     "title": "🔴تغییر مهم در بازار نفت آسیا؛ عربستان در تأمین نفت هند از امارات پیش افتاد",
@@ -12657,6 +12840,15 @@
     "score_effect": null
   },
   {
+    "id": "e9bbfcaca1907afd099b",
+    "source_id": "aljazeera",
+    "title": "What would it take for Palestinians to vote before September 2027?",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027?traffic_source=rss",
+    "published": "Tue, 01 Dec 2026 22:06:06 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "e9f1754cb2d8d0251ee7",
     "source_id": "aljazeera",
     "title": "Israel’s Eisenkot secures first coalition partner in bid to form government",
@@ -13026,6 +13218,15 @@
     "score_effect": null
   },
   {
+    "id": "f0c16aa3fdb9c145a7c4",
+    "source_id": "aljazeera",
+    "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
+    "url": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss",
+    "published": "Tue, 01 Dec 2026 21:06:24 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "f0cce25fe3e37b0e23b7",
     "source_id": "bbc",
     "title": "Could Democrats in Congress end the war in Iran?",
@@ -13092,6 +13293,15 @@
     "source_kind": "public_telegram_preview",
     "status": "unverified_candidate",
     "verification": "requires_independent_primary_or_reputable_source",
+    "score_effect": null
+  },
+  {
+    "id": "f23e2562e52f25725654",
+    "source_id": "axios",
+    "title": "China \"eroding\" U.S. military subsea advantage",
+    "url": "https://www.axios.com/2026/12/01/china-pla-submarines-uuvs-indopacific",
+    "published": "Tue, 01 Dec 2026 10:45:06 +0000",
+    "status": "unverified_candidate",
     "score_effect": null
   },
   {
