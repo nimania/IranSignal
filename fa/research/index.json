@@ -1,7 +1,15 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-02T02:43:59.617943+03:30",
+  "generated_at": "2026-12-02T08:29:17.252477+03:30",
   "items": [
+    {
+      "id": "monthly-2026-12-02",
+      "title": "نقشه ماهانه | 2026-12-02",
+      "kind": "گزارش نقشه ماهانه",
+      "date": "2026-12-02",
+      "status": "auto_archive_only",
+      "url": "/IranSignal/fa/radar/monthly/2026-12-02/"
+    },
     {
       "id": "daily-2026-12-02",
       "title": "رادار روزانه | 2026-12-02",
