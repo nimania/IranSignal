@@ -2882,3 +2882,10 @@ date,metric,region,value,unit,source_url,source_name,observation_scope,verified
 2026-11-20,commercial_vessel_transits,Strait of Hormuz,4,daily_calls,https://portwatch.imf.org/,IMF PortWatch,IMF PortWatch; chokepoint6; n_total; AIS-observed commercial transit calls,true
 2026-11-21,commercial_vessel_transits,Strait of Hormuz,4,daily_calls,https://portwatch.imf.org/,IMF PortWatch,IMF PortWatch; chokepoint6; n_total; AIS-observed commercial transit calls,true
 2026-11-22,commercial_vessel_transits,Strait of Hormuz,1,daily_calls,https://portwatch.imf.org/,IMF PortWatch,IMF PortWatch; chokepoint6; n_total; AIS-observed commercial transit calls,true
+2026-11-23,commercial_vessel_transits,Strait of Hormuz,1,daily_calls,https://portwatch.imf.org/,IMF PortWatch,IMF PortWatch; chokepoint6; n_total; AIS-observed commercial transit calls,true
+2026-11-24,commercial_vessel_transits,Strait of Hormuz,0,daily_calls,https://portwatch.imf.org/,IMF PortWatch,IMF PortWatch; chokepoint6; n_total; AIS-observed commercial transit calls,true
+2026-11-25,commercial_vessel_transits,Strait of Hormuz,1,daily_calls,https://portwatch.imf.org/,IMF PortWatch,IMF PortWatch; chokepoint6; n_total; AIS-observed commercial transit calls,true
+2026-11-26,commercial_vessel_transits,Strait of Hormuz,2,daily_calls,https://portwatch.imf.org/,IMF PortWatch,IMF PortWatch; chokepoint6; n_total; AIS-observed commercial transit calls,true
+2026-11-27,commercial_vessel_transits,Strait of Hormuz,3,daily_calls,https://portwatch.imf.org/,IMF PortWatch,IMF PortWatch; chokepoint6; n_total; AIS-observed commercial transit calls,true
+2026-11-28,commercial_vessel_transits,Strait of Hormuz,2,daily_calls,https://portwatch.imf.org/,IMF PortWatch,IMF PortWatch; chokepoint6; n_total; AIS-observed commercial transit calls,true
+2026-11-29,commercial_vessel_transits,Strait of Hormuz,3,daily_calls,https://portwatch.imf.org/,IMF PortWatch,IMF PortWatch; chokepoint6; n_total; AIS-observed commercial transit calls,true
