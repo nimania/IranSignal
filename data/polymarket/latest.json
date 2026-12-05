@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-05T10:37:29+00:00",
+  "observed_at": "2026-12-05T19:13:43+00:00",
   "source_api": "https://gamma-api.polymarket.com/markets",
   "coverage_note": "Up to 2,100 active Gamma markets scanned using supported offsets (0..2000); question-filtered coverage is not exhaustive.",
   "markets": [
@@ -9,14 +9,14 @@
       "question": "US recognizes Reza Pahlavi as leader of Iran in 2026?",
       "slug": "us-recognizes-reza-pahlavi-as-leader-of-iran-in2026",
       "end_date": "2027-01-01T04:59:00Z",
-      "yes_market_price": 0.0195,
+      "yes_market_price": 0.02,
       "volume": 705545.3485430001,
-      "liquidity": 65016.84205,
+      "liquidity": 64359.44199,
       "source": "Polymarket Gamma API",
       "status": "market_expectation_not_scenario_probability",
       "resolution_rule_excerpt": "This market will resolve to \"Yes\" if the Trump administration announces that the United States officially recognizes Reza Pahlavi as the \"leader of Iran\" by December 31, 2026, 11:59 ET. Otherwise, this market will resolve to \"No\".\n\nRoles that could qualify for \"leader of Iran\" status include, but are not limited to, \"head of state,\" \"prime minister,\" or other similar roles that give him primary executive authority in the territory of Iran.\n\nA qualifying US statement must be direct and unqualifie",
-      "delta_24h": 0.8,
-      "delta_7d": 0.85
+      "delta_24h": 0.9,
+      "delta_7d": 0.9
     },
     {
       "market_id": "1170144",
@@ -24,14 +24,14 @@
       "question": "Will the US officially declare war on Iran by December 31, 2026?",
       "slug": "will-the-us-officially-declare-war-on-iran-by-december-31-2026-746",
       "end_date": "2027-01-01T04:59:00Z",
-      "yes_market_price": 0.0165,
-      "volume": 1006458.725131,
-      "liquidity": 97489.69734,
+      "yes_market_price": 0.017,
+      "volume": 1007494.7046050001,
+      "liquidity": 97289.7658,
       "source": "Polymarket Gamma API",
       "status": "market_expectation_not_scenario_probability",
       "resolution_rule_excerpt": "This market will resolve to \"Yes\" if the United States formally declares war on Iran through an act of Congress between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No.\"\n\nTo qualify, Congress must pass a formal declaration of war, consistent with its constitutional authority under Article I, Section 8. Authorizations for the use of military force (AUMFs), executive orders, presidential statements, or military actions do not qualify unless accompani",
-      "delta_24h": 0.3,
-      "delta_7d": 0.1
+      "delta_24h": 0.35,
+      "delta_7d": 0.15
     },
     {
       "market_id": "663583",
@@ -40,8 +40,8 @@
       "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
       "end_date": "2027-01-01T04:59:00Z",
       "yes_market_price": 0.0175,
-      "volume": 31580796.115151998,
-      "liquidity": 370602.49151,
+      "volume": 31591840.439553,
+      "liquidity": 351323.80184,
       "source": "Polymarket Gamma API",
       "status": "market_expectation_not_scenario_probability",
       "resolution_rule_excerpt": "This market will resolve to \"Yes\" if the Islamic Republic of Iran’s current ruling regime is overthrown, collapsed, or otherwise ceases to govern by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nThis requires a broad consensus of reporting indicating that core structures of the Islamic Republic (e.g. the office of the Supreme Leader, the Guardian Council, IRGC control under clerical authority) have been dissolved, incapacitated, or replaced by a fundamentally diff",
@@ -54,14 +54,14 @@
       "question": "Will the U.S. invade Iran before 2027?",
       "slug": "will-the-us-invade-iran-before-2027",
       "end_date": "2027-01-01T04:59:00Z",
-      "yes_market_price": 0.0375,
-      "volume": 82718250.243591,
-      "liquidity": 184921.63653,
+      "yes_market_price": 0.0415,
+      "volume": 82750849.686764,
+      "liquidity": 193884.11716,
       "source": "Polymarket Gamma API",
       "status": "market_expectation_not_scenario_probability",
       "resolution_rule_excerpt": "This market will resolve to \"Yes\" if the United States commences a military offensive intended to establish control over any portion of Iran by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nFor the purposes of this market, land de facto controlled by Iran or the United States as of November 4, 2025 12:00 PM ET, will be considered the sovereign territory of that country.\n\nThe resolution source for this market will be a consensus of credible sources.",
       "delta_24h": 0.7,
-      "delta_7d": -1.75
+      "delta_7d": -1.35
     },
     {
       "market_id": "665521",
@@ -69,14 +69,14 @@
       "question": "Iran nuclear test before 2027?",
       "slug": "iran-nuclear-test-before-2027",
       "end_date": "2027-01-01T04:59:00Z",
-      "yes_market_price": 0.0195,
-      "volume": 327344.99967600004,
-      "liquidity": 50565.60202,
+      "yes_market_price": 0.017,
+      "volume": 327372.9996759999,
+      "liquidity": 53671.42085,
       "source": "Polymarket Gamma API",
       "status": "market_expectation_not_scenario_probability",
       "resolution_rule_excerpt": "This market will resolve to \"Yes\" if Iran conducts a nuclear test by December 31, 2026 11:59pm ET. Otherwise, this market will resolve to \"No\".\n\nA nuclear test is defined as the intentional non-combat detonation of a device by Iran that produces a nuclear chain reaction (fission or fusion), regardless of yield.\n\nAccidents, radiological dispersal devices (bombs that spread radioactive material using conventional explosives such as \"dirty bombs\"), or actions by third parties will not count toward ",
-      "delta_24h": 0.45,
-      "delta_7d": 0.15
+      "delta_24h": 0.15,
+      "delta_7d": -0.1
     },
     {
       "market_id": "665727",
@@ -85,8 +85,8 @@
       "slug": "will-iran-withdraw-from-the-npt-before-2027",
       "end_date": "2027-01-01T04:59:00Z",
       "yes_market_price": 0.036,
-      "volume": 692434.089074,
-      "liquidity": 32483.03537,
+      "volume": 692542.089074,
+      "liquidity": 33716.40352,
       "source": "Polymarket Gamma API",
       "status": "market_expectation_not_scenario_probability",
       "resolution_rule_excerpt": "This market will resolve to \"Yes\" if the Islamic Republic of Iran formally notifies the United Nations of its decision to withdraw from the Nuclear Non-Proliferation Treaty (NPT), pursuant to Article X of the treaty by December 31, 2026 at 11:59 PM ET. Otherwise, this market will resolve to \"No.\"\n\nTo qualify, the Iranian government must issue an official written notice that explicitly states its intention to withdraw under Article X of the NPT.\n\nThe resolution sources for this market will be a c",
@@ -99,14 +99,14 @@
       "question": "Iran Nuke before 2027?",
       "slug": "iran-nuke-before-2027",
       "end_date": "2027-01-01T04:59:00Z",
-      "yes_market_price": 0.0165,
-      "volume": 1665551.5079419997,
-      "liquidity": 131062.16372,
+      "yes_market_price": 0.016,
+      "volume": 1665592.4979419997,
+      "liquidity": 127930.10663,
       "source": "Polymarket Gamma API",
       "status": "market_expectation_not_scenario_probability",
       "resolution_rule_excerpt": "This market will resolve to \"Yes\" if credible reports from international nuclear agencies, Iran's government itself, or credible global news sources officially confirm that Iran possesses a nuclear weapon by December 31, 2026, 11:59 PM ET.\n\nOtherwise, this market will resolve to \"No\".",
-      "delta_24h": 0.6,
-      "delta_7d": -0.4
+      "delta_24h": 0.45,
+      "delta_7d": -0.45
     },
     {
       "market_id": "689102",
