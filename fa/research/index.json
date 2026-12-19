@@ -1,7 +1,15 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T17:15:22.149352+03:30",
+  "generated_at": "2026-12-19T13:51:02.371412+03:30",
   "items": [
+    {
+      "id": "daily-2026-12-19",
+      "title": "رادار روزانه | 2026-12-19",
+      "kind": "گزارش رادار روزانه",
+      "date": "2026-12-19",
+      "status": "auto_archive_only",
+      "url": "/IranSignal/fa/radar/daily/2026-12-19/"
+    },
     {
       "id": "weekly-2026-12-17",
       "title": "نبض هفته | 2026-12-17",
