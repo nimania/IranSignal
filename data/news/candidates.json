@@ -735,6 +735,15 @@
     "score_effect": null
   },
   {
+    "id": "08bcfa4340725e805010",
+    "source_id": "aljazeera",
+    "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+    "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+    "published": "Sat, 26 Dec 2026 23:53:03 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "08ca9be316476f0ca160",
     "source_id": "simorghdata369",
     "title": "🔴کنسول ایران در بصره: هر چهار قربانی حمله پهپادی در عراق ایرانی بودند",
@@ -2259,6 +2268,15 @@
     "score_effect": null
   },
   {
+    "id": "1b0dae2dc2e8784754ee",
+    "source_id": "aljazeera",
+    "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 00:00:00 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "1b11f4719da22eb5276b",
     "source_id": "axios",
     "title": "Trump looks to chart post-Bibi course in first meeting with Eisenkot",
@@ -2321,6 +2339,15 @@
     "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
     "published": "Sun, 13 Dec 2026 02:51:10 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
+    "id": "1c05d990b43f5bf7347d",
+    "source_id": "aljazeera",
+    "title": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
+    "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 01:53:44 +0000",
     "status": "unverified_candidate",
     "score_effect": null
   },
@@ -7455,6 +7482,15 @@
     "score_effect": null
   },
   {
+    "id": "49bfff257559b0071328",
+    "source_id": "aljazeera",
+    "title": "Clashes erupt at anti-government protests in Israel",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 01:37:04 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "49c6a456999e5902e38d",
     "source_id": "simorghdata369",
     "title": "🔴وال‌استریت ژورنال: آمریکا جزیره قشم را هدف حمله هوایی قرار داد؛ افشای عملیات نظامی اعلام‌نشده واشنگتن",
@@ -8562,6 +8598,15 @@
     "score_effect": null
   },
   {
+    "id": "5436250bcc16b599df57",
+    "source_id": "aljazeera",
+    "title": "Arab bus driver attacked by group of yeshiva Jews",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 00:12:17 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "546a4f5fad297a9c7d43",
     "source_id": "aljazeera",
     "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
@@ -8769,6 +8814,15 @@
     "score_effect": null
   },
   {
+    "id": "56ced87b6f1ff1efe1f5",
+    "source_id": "aljazeera",
+    "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+    "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 03:11:59 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "5704825a3b6d6e5a084b",
     "source_id": "aljazeera",
     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
@@ -8970,6 +9024,15 @@
     "source_kind": "public_telegram_preview",
     "status": "unverified_candidate",
     "verification": "requires_independent_primary_or_reputable_source",
+    "score_effect": null
+  },
+  {
+    "id": "58a677ebd93102912349",
+    "source_id": "aljazeera",
+    "title": "Israel releases footage of deadly airstrike in southern Syria",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 04:11:01 +0000",
+    "status": "unverified_candidate",
     "score_effect": null
   },
   {
@@ -14259,6 +14322,15 @@
     "score_effect": null
   },
   {
+    "id": "8fd20351e3cf20f32821",
+    "source_id": "aljazeera",
+    "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 03:21:40 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
     "id": "8fe83df362e5c8f5f335",
     "source_id": "aljazeera",
     "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
@@ -18036,6 +18108,18 @@
     "score_effect": null
   },
   {
+    "id": "b78dd41bb01c672a6845",
+    "source_id": "simorghdata369",
+    "title": "🔴سپاه: نظارت بر انتقال نفت میان کشتی‌ها به خارج از تنگه هرمز گسترش می‌یابد",
+    "url": "https://t.me/simorghdata369/6004",
+    "published": "2026-12-27T04:15:02+00:00",
+    "excerpt": "🔴سپاه: نظارت بر انتقال نفت میان کشتی‌ها به خارج از تنگه هرمز گسترش می‌یابد نیروی دریایی سپاه پاسداران هشدار داد شناورهایی که به گفته این نیرو در انتقال غیرمجاز نفت از کشتی به کشتی، موسوم به STS، مشارکت دارند، حتی پس از خروج از تنگه هرمز نیز ممکن است مشمول اقدامات اعلام‌شده ایران شوند. #️⃣این موضع در ادامه محدودیت‌های دریایی مورد ادعای تهران و افزایش تنش بر سر مسیرهای کشتیرانی خلیج فارس مطرح شده است. #️⃣سپاه اعلام کرده فعالیت شناورها و انتقال محموله‌های نفتی را با حساسیت اطلاعاتی بیشتری دنبال خواهد کرد. ⚠️این هشدار به معنای وقوع حمله جدید یا ایجاد صلاحیت حقوقی مورد پذیرش سایر کشورها برای اقدام خارج از تنگه نیست. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata369✅ zal🔋🔋 👉👍👍👍",
+    "source_kind": "public_telegram_preview",
+    "status": "unverified_candidate",
+    "verification": "requires_independent_primary_or_reputable_source",
+    "score_effect": null
+  },
+  {
     "id": "b79c330cc8279a7d094f",
     "source_id": "simorghdata369",
     "title": "🔴مذاکرات ایران و آمریکا روی میز ائتلاف دفاعی مکه؛ انتشار بیانیه مشترک نشست اسلام‌آباد",
@@ -18722,6 +18806,15 @@
     "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
     "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
     "published": "Tue, 15 Dec 2026 12:18:24 +0000",
+    "status": "unverified_candidate",
+    "score_effect": null
+  },
+  {
+    "id": "c01c54126db2adf2b66a",
+    "source_id": "aljazeera",
+    "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+    "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+    "published": "Sat, 26 Dec 2026 23:26:07 +0000",
     "status": "unverified_candidate",
     "score_effect": null
   },
@@ -19704,6 +19797,18 @@
     "score_effect": null
   },
   {
+    "id": "cb919df63e67bde6c631",
+    "source_id": "simorghdata369",
+    "title": "🔴قالیباف: ایران برای عبور امن کشتی‌های چینی از تنگه هرمز تدابیر ویژه‌ای اتخاذ کرد",
+    "url": "https://t.me/simorghdata369/6007",
+    "published": "2026-12-27T05:50:11+00:00",
+    "excerpt": "🔴قالیباف: ایران برای عبور امن کشتی‌های چینی از تنگه هرمز تدابیر ویژه‌ای اتخاذ کرد محمدباقر قالیباف، رئیس مجلس شورای اسلامی، اعلام کرد ایران برای تسهیل عبور کشتی‌های مرتبط با چین از تنگه هرمز تدابیر ویژه‌ای اتخاذ کرده است. #️⃣قالیباف در گفت‌وگو با رسانه‌های چینی گفت در جریان محاصره دریایی آمریکا، شمار قابل‌توجهی از شناورهای متعلق به شرکت‌های چینی، دارای خدمه چینی یا حامل محموله‌های این کشور با مشکلاتی در خلیج فارس روبه‌رو شده‌اند. #️⃣او تأکید کرد تهران اقداماتی برای تسهیل عبور امن این شناورها انجام داده است. #️⃣رئیس مجلس همچنین خواستار تقویت همکاری‌های دیپلماتیک تهران و پکن در زمینه امنیت منطقه‌ای شد. ⚠️جزئیات اجرایی این تدابیر، تعداد کشتی‌های مشمول و میزان عبور موفق آن‌ها به‌صورت مستقل تأیید نشده است. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata369✅ zal🔋🔋 👉👍👍👍",
+    "source_kind": "public_telegram_preview",
+    "status": "unverified_candidate",
+    "verification": "requires_independent_primary_or_reputable_source",
+    "score_effect": null
+  },
+  {
     "id": "cba9b3a7eaf832834669",
     "source_id": "aljazeera",
     "title": "Iran war live: Saudi forces attack Sanaa after Houthis target Riyadh",
@@ -20052,6 +20157,18 @@
     "url": "https://t.me/simorghdata369/4439",
     "published": "2026-11-29T20:50:17+00:00",
     "excerpt": "🔴ارتش اسرائیل آغاز دوره جدید جذب نیرو برای یگان‌های رزمی را اعلام کرد ارتش اسرائیل امروز از آغاز دوره سربازگیری نوامبر و دسامبر ۲۰۲۶ خبر داد. #️⃣قرار است هزاران نیروی جدید زن و مرد طی هفته‌های آینده وارد خدمت نظامی شوند. #️⃣ارتش اسرائیل اعلام کرده برنامه جذب نیرو متناسب با نیازهای عملیاتی یگان‌ها و شرایط امنیتی جبهه‌های مختلف تنظیم شده است. 📌این فراخوان بخشی از چرخه سربازگیری ارتش اسرائیل است و به معنای بسیج اضطراری نیروهای ذخیره یا صدور فرمان حمله به ایران نیست. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata369✅ zal🪫 👉👍👍👍",
+    "source_kind": "public_telegram_preview",
+    "status": "unverified_candidate",
+    "verification": "requires_independent_primary_or_reputable_source",
+    "score_effect": null
+  },
+  {
+    "id": "cfa1562785f3024ff276",
+    "source_id": "simorghdata369",
+    "title": "🔴سپاه مدعی انهدام یک شناور بدون‌سرنشین آمریکایی در تنگه هرمز شد",
+    "url": "https://t.me/simorghdata369/6005",
+    "published": "2026-12-27T05:02:36+00:00",
+    "excerpt": "🔴سپاه مدعی انهدام یک شناور بدون‌سرنشین آمریکایی در تنگه هرمز شد نیروی دریایی سپاه پاسداران اعلام کرد یک شناور سطحی بدون‌سرنشین آمریکایی از نوع GARC را در تنگه هرمز منهدم کرده است. #️⃣به ادعای این نیرو، شناورهای یادشده برای پشتیبانی از هدایت کشتی‌ها در مسیر جنوبی تنگه هرمز مورد استفاده نیروی دریایی آمریکا قرار می‌گیرند. #️⃣سپاه همچنین مدعی شده این چهارمین مورد از انهدام یا تصرف شناورهای بدون‌سرنشین آمریکایی توسط این نیرو است. ⚠️جزئیات عملیات، هویت دقیق شناور و ادعای انهدام آن از سوی منابع مستقل تأیید نشده است. 📡 🌟آشیان سیمرغ تنها رسانه خبری دکتر مهدی مطهرنیا📽 @simorghdata369✅ zal🔋🔋 👉👍👍👍",
     "source_kind": "public_telegram_preview",
     "status": "unverified_candidate",
     "verification": "requires_independent_primary_or_reputable_source",
