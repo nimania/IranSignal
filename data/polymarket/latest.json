@@ -1,23 +1,8 @@
 {
-  "observed_at": "2027-01-01T17:19:34+00:00",
+  "observed_at": "2027-01-01T23:31:44+00:00",
   "source_api": "https://gamma-api.polymarket.com/markets",
   "coverage_note": "Up to 2,100 active Gamma markets scanned using supported offsets (0..2000); question-filtered coverage is not exhaustive.",
   "markets": [
-    {
-      "market_id": "1796138",
-      "condition_id": "0xff68b32e6543ae8b44ccb520604b6ea224a1bac071a186fb65f6f40949a758df",
-      "question": " Iran agrees to end enrichment of uranium by December 31?",
-      "slug": "iran-agrees-to-end-enrichment-of-uranium-by-december-31-1",
-      "end_date": "2027-01-01T04:59:00Z",
-      "yes_market_price": 0.0005,
-      "volume": 2418390.179504,
-      "liquidity": 73100.22502,
-      "source": "Polymarket Gamma API",
-      "status": "market_expectation_not_scenario_probability",
-      "resolution_rule_excerpt": "This market will resolve to \"Yes\" if Iran publicly agrees to end all enrichment of uranium by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn official pledge by Iran to end all enrichment of Uranium will qualify for a “Yes” resolution whether as a unilateral announcement or part of an agreement with the U.S. or Israel.\n\nAny agreement or pledge made before the resolution date of this market will qualify, regardless of if/when the agreement goes into effect.\n\nAn ag",
-      "delta_24h": null,
-      "delta_7d": null
-    },
     {
       "market_id": "2176270",
       "condition_id": "0x5c79dfde05559b79a9cb9f7c4187e4d49632dd042572ae676952f812732591cc",
@@ -25,11 +10,26 @@
       "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
       "end_date": "2027-01-01T04:59:00Z",
       "yes_market_price": 0.0005,
-      "volume": 20149906.170815,
-      "liquidity": 1041222.722480994,
+      "volume": 20200969.450815,
+      "liquidity": 662146.189470994,
       "source": "Polymarket Gamma API",
       "status": "market_expectation_not_scenario_probability",
       "resolution_rule_excerpt": "This market will resolve to “Yes” if IMF Portwatch publishes a 7-day moving average of transit calls (“Arrivals of Ships”) for the Strait of Hormuz equal to or above 60 for any date between market creation and December 31, 2026. Otherwise, this market will resolve to “No”.\n\nDaily transit calls include container, dry bulk, roll-on/roll-off, general cargo, and tanker ships. Ships not reported by IMF Portwatch will not be considered.\n\nThis market will resolve as soon as IMF Portwatch publishes a 7-",
+      "delta_24h": null,
+      "delta_7d": null
+    },
+    {
+      "market_id": "2737233",
+      "condition_id": "0xe802435286a79c0086810443a824d596619a6f34f901c112f0b70e4e140d6165",
+      "question": "Iran leadership change by June 30, 2027?",
+      "slug": "iran-leadership-change-by-june-30-2027-674-937-179-655",
+      "end_date": "2027-07-01T03:59:00Z",
+      "yes_market_price": 0.76,
+      "volume": 1273044.177246,
+      "liquidity": 54608.68434504,
+      "source": "Polymarket Gamma API",
+      "status": "market_expectation_not_scenario_probability",
+      "resolution_rule_excerpt": "This market will resolve to \"Yes\" if the Supreme Leader of Iran, Mojtaba Khamenei, ceases to be the de facto leader of Iran at any point between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nMojtaba Khamenei will be considered to no longer be the de facto leader of Iran if he is removed from power, is detained, or otherwise loses his position or is prevented from acting as the de facto leader of Iran within this market's timeframe.\n\nAn official a",
       "delta_24h": null,
       "delta_7d": null
     },
