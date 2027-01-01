@@ -398,5 +398,53 @@
     "resolution_rule_excerpt": "In the upcoming game, scheduled for November 30, 2025\nIf CD Mirandés wins, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf the game is postponed, this market will remain open until the game has been completed.\nIf the game is canceled entirely, with no make-up game, this market will resolve \"No\".\nThis market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.",
     "delta_24h": 0.0,
     "delta_7d": 0.0
+  },
+  {
+    "observed_at": "2027-01-01T17:19:34+00:00",
+    "market_id": "1796138",
+    "condition_id": "0xff68b32e6543ae8b44ccb520604b6ea224a1bac071a186fb65f6f40949a758df",
+    "question": " Iran agrees to end enrichment of uranium by December 31?",
+    "slug": "iran-agrees-to-end-enrichment-of-uranium-by-december-31-1",
+    "end_date": "2027-01-01T04:59:00Z",
+    "yes_market_price": 0.0005,
+    "volume": 2418390.179504,
+    "liquidity": 73100.22502,
+    "source": "Polymarket Gamma API",
+    "status": "market_expectation_not_scenario_probability",
+    "resolution_rule_excerpt": "This market will resolve to \"Yes\" if Iran publicly agrees to end all enrichment of uranium by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn official pledge by Iran to end all enrichment of Uranium will qualify for a “Yes” resolution whether as a unilateral announcement or part of an agreement with the U.S. or Israel.\n\nAny agreement or pledge made before the resolution date of this market will qualify, regardless of if/when the agreement goes into effect.\n\nAn ag",
+    "delta_24h": null,
+    "delta_7d": null
+  },
+  {
+    "observed_at": "2027-01-01T17:19:34+00:00",
+    "market_id": "2176270",
+    "condition_id": "0x5c79dfde05559b79a9cb9f7c4187e4d49632dd042572ae676952f812732591cc",
+    "question": "Strait of Hormuz traffic returns to normal by December 31?",
+    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+    "end_date": "2027-01-01T04:59:00Z",
+    "yes_market_price": 0.0005,
+    "volume": 20149906.170815,
+    "liquidity": 1041222.722480994,
+    "source": "Polymarket Gamma API",
+    "status": "market_expectation_not_scenario_probability",
+    "resolution_rule_excerpt": "This market will resolve to “Yes” if IMF Portwatch publishes a 7-day moving average of transit calls (“Arrivals of Ships”) for the Strait of Hormuz equal to or above 60 for any date between market creation and December 31, 2026. Otherwise, this market will resolve to “No”.\n\nDaily transit calls include container, dry bulk, roll-on/roll-off, general cargo, and tanker ships. Ships not reported by IMF Portwatch will not be considered.\n\nThis market will resolve as soon as IMF Portwatch publishes a 7-",
+    "delta_24h": null,
+    "delta_7d": null
+  },
+  {
+    "observed_at": "2027-01-01T17:19:34+00:00",
+    "market_id": "689102",
+    "condition_id": "0x4b973ddbb69b34a16154970ac7d3acaffe6e687c366a76c39628364f9e5db903",
+    "question": "Will CD Mirandés win on 2025-11-30?",
+    "slug": "es2-mir-rso-2025-11-30-mir",
+    "end_date": "2025-11-30T17:30:00Z",
+    "yes_market_price": 0.5,
+    "volume": null,
+    "liquidity": 0.02,
+    "source": "Polymarket Gamma API",
+    "status": "market_expectation_not_scenario_probability",
+    "resolution_rule_excerpt": "In the upcoming game, scheduled for November 30, 2025\nIf CD Mirandés wins, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf the game is postponed, this market will remain open until the game has been completed.\nIf the game is canceled entirely, with no make-up game, this market will resolve \"No\".\nThis market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.",
+    "delta_24h": 0.0,
+    "delta_7d": 0.0
   }
 ]
