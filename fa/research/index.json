@@ -1,7 +1,15 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-31T18:23:24.310519+03:30",
+  "generated_at": "2027-01-01T19:32:40.771895+03:30",
   "items": [
+    {
+      "id": "monthly-2027-01-01",
+      "title": "نقشه ماهانه | 2027-01-01",
+      "kind": "گزارش نقشه ماهانه",
+      "date": "2027-01-01",
+      "status": "auto_archive_only",
+      "url": "/IranSignal/fa/radar/monthly/2027-01-01/"
+    },
     {
       "id": "weekly-2026-12-31",
       "title": "نبض هفته | 2026-12-31",
