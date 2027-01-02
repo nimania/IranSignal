@@ -1,7 +1,15 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-01T19:32:40.771895+03:30",
+  "generated_at": "2027-01-02T15:18:00.244702+03:30",
   "items": [
+    {
+      "id": "daily-2027-01-02",
+      "title": "رادار روزانه | 2027-01-02",
+      "kind": "گزارش رادار روزانه",
+      "date": "2027-01-02",
+      "status": "auto_archive_only",
+      "url": "/IranSignal/fa/radar/daily/2027-01-02/"
+    },
     {
       "id": "monthly-2027-01-01",
       "title": "نقشه ماهانه | 2027-01-01",
